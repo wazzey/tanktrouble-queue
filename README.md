@@ -3,6 +3,8 @@
 In an online game, a box in the right-hand column shows how many are playing, the queue in the game's own order (1st,
 2nd, 3rd...) and who's spectating. It is the queue box from TankTrouble Color Lab, on its own.
 
+**[⬇ Download TankTrouble Queue](https://github.com/wazzey/tanktrouble-queue/archive/refs/heads/main.zip)** (a zip of the latest version; install steps below)
+
 - **Where it sits:** with the game's own boxes on the right, straight under Message The Laboratory, so it never covers
   the game, the ads or another box. It shows only while you're in an online game, playing or spectating.
 - **Click the header** to show or hide the lists (the counts stay).
@@ -13,12 +15,12 @@ In an online game, a box in the right-hand column shows how many are playing, th
 
 ## Install
 
-1. On this page, click **Code** → **Download ZIP**, and unzip it.
+1. [Download the zip](https://github.com/wazzey/tanktrouble-queue/archive/refs/heads/main.zip) and unzip it.
 2. Open `chrome://extensions` (or `brave://extensions`) and turn on **Developer mode**.
 3. Click **Load unpacked** and pick the unzipped folder (the one with `manifest.json` in it).
 4. Reload any open TankTrouble tab.
 
-To update, download it again and replace the folder, then click the reload arrow on the extension.
+To update, download it again from the same link and replace the folder, then click the reload arrow on the extension.
 
 With Color Lab installed as well, only Color Lab's own queue box shows.
 
