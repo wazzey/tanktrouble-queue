@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "TankTrouble Queue",
+  "version": "1.1.0",
+  "description": "In online games, a box in the right-hand column shows who's queuing (1st, 2nd...) and who's spectating.",
+  "minimum_chrome_version": "120",
+  "content_scripts": [
+    {
+      "matches": ["https://tanktrouble.com/*"],
+      "js": ["src/queue.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
